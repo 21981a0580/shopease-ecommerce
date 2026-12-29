@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: shopease-ecommerce
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: PORT
+        value: 8081
